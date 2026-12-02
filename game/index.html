@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMEN REEF — Prism Ray Defender</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="640" aria-label="Lumen Reef game canvas"></canvas>
+  <div id="lobby-panel" role="group" aria-label="Lobby controls">
+    <button id="start" type="button">▶ START</button>
+    <label class="ctl">Graphics
+      <select id="preset">
+        <option value="low">LOW</option>
+        <option value="medium">MEDIUM</option>
+        <option value="high">HIGH</option>
+      </select>
+    </label>
+    <button id="sound" type="button">Sound: ON</button>
+  </div>
+  <p id="hint">Move: WASD / arrows / drag · Shoot: Space / hold · Pause: P · Mute: lobby panel</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

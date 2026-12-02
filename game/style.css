@@ -1,0 +1,58 @@
+/* LUMEN REEF lobby + stage styling: pastel reef palette, clipping-free. */
+:root {
+  --deep: #1d3350;
+  --mint: #b9e5df;
+  --aqua: #8fd8e8;
+  --blush: #f3c9dc;
+  --cream: #fff3df;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--deep); }
+body {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+  color: var(--cream);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(6px, 1.5vmin, 14px);
+  width: min(97vw, 1000px);
+}
+canvas {
+  width: 100%;
+  height: auto;
+  max-height: 76dvh;
+  aspect-ratio: 3 / 2;
+  border-radius: 14px;
+  border: 2px solid rgba(185, 229, 223, 0.35);
+  touch-action: none;
+  background: #2a4a6e;
+}
+#lobby-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+#lobby-panel button, #lobby-panel select {
+  min-height: 44px;
+  min-width: 44px;
+  font-size: clamp(14px, 2.4vmin, 17px);
+  border-radius: 999px;
+  border: 2px solid var(--mint);
+  background: rgba(185, 229, 223, 0.14);
+  color: var(--cream);
+  padding: 8px 18px;
+  cursor: pointer;
+}
+#lobby-panel select { background: #2a4a6e; }
+#start { background: var(--blush); color: #34304a; font-weight: 700; border-color: var(--blush); }
+.ctl { display: flex; align-items: center; gap: 8px; font-size: clamp(14px, 2.4vmin, 17px); }
+#hint { margin: 0; font-size: clamp(12px, 2vmin, 15px); opacity: 0.85; text-align: center; }
